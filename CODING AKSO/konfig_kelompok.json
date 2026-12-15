@@ -1,0 +1,53 @@
+{
+  "kelompok": 8,
+  "anggota": [
+    [
+      "Ilham Maulana Putra",
+      "26031554054"
+    ],
+    [
+      "Rizki Aprilia Yuswandari",
+      "26031554159"
+    ],
+    [
+      "Maulida Salma",
+      "26031554101"
+    ]
+  ],
+  "konfig": {
+    "seed": 8118,
+    "n_file": 300,
+    "delay_ms": [
+      50,
+      120
+    ],
+    "ukuran_kb": [
+      50,
+      70
+    ],
+    "n_gambar": 400,
+    "sisi_gambar": 128,
+    "ambang": 100,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": true
+  },
+  "konfig_id": "f24a2e7e",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 8,
+    "cpu_fisik": 4,
+    "ram_gb": 8.2,
+    "gil_aktif": true
+  }
+}
