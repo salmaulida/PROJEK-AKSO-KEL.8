@@ -15,7 +15,7 @@ Eksperimen ini membandingkan empat model eksekusi Python (sekuensial, threading,
 ## **Hasil Singkat** 
 - I/O-bound: threading dan asyncio mendekati speedup ideal (sekitar 4× pada 4 worker, 49× pada 64 worker). Asyncio jauh lebih hemat context switch.
 - CPU-bound: GIL membuat threading dan asyncio biasa tidak mempercepat (sekitar 1×). Hanya multiprocessing dan asyncio + process pool yang mempercepat, maksimal sekitar 2,8× pada mesin 4 core fisik.
-- Hipotesis: 6 dari 7 prediksi awal tepat.
+- Hipotesis: 5 dari 7 prediksi awal tepat.
 
 ## **Cara Menjalankan** 
 
